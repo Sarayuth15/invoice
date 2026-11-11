@@ -45,7 +45,8 @@ let imageDatabase = {
         "7": ["img/img_2026/7.jpg"],
         "8": ["img/img_2026/8.jpg"],
         "9": ["img/img_2026/9.jpg"],
-        "10": ["img/img_2026/10.jpg"]
+        "10": ["img/img_2026/10.jpg"],
+        "11": ["img/img_2026/11.jpg"]
     }
 };
 
